@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+            <!-- Mobile search bar -->
+            <form class="w-100 d-block d-lg-none my-2">
+                <div class="position-relative">
+                    <input class="form-control ps-5" type="search" placeholder="Search" aria-label="Search"
+                        style="background-color: #f8fffa;">
+                    <img src="search_emoji.webp" alt="search"
+                        style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; opacity: 1;">
+                </div>
+            </form>
+
+            <!-- Toggler (mobile only) -->
+            <button class="navbar-toggler d-lg-none ms-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Nav content -->
+            <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+                <!-- Nav items (common for mobile & desktop) -->
+                <ul class="navbar-nav align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold px-3 py-2" href="#"
+                            style="background-color: #e6f9ee; border-radius: 8px;">Home</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn px-3 py-2" href="#">Courses</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn px-3 py-2" href="#">Sign Up</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-success px-3 py-2" href="#">Login</a>
+                    </li>
+                </ul>
+
+                <!-- Desktop search bar -->
+                <form class="d-none d-lg-block mx-4" style="width:400px;">
+                    <div class="position-relative">
+                        <input class="form-control ps-5" type="search" placeholder="Search" aria-label="Search"
+                            style="background-color: #f8fffa;">
+                        <img src="search_emoji.webp" alt="search"
+                            style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; opacity: 1;">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <section class="container text-center py-5">
+        <div class="mb-4">
+            <h2 class="fw-bold">
+                <span class="text-success">Unlock</span> Your Potential
+            </h2>
+            <h4 class="fw-semibold mt-3">with our Online Courses.</h4>
+            <p class="text-muted">Learn from Industry Experts and Enhance Your Skills.</p>
+        </div>
+        <a href="#" class="btn btn-success btn-lg">Explore Courses</a>
+    </section>
+
+    <section class="container py-5">
+        <p class="text-success fw-semibold mb-1">Explore Programs</p>
+        <h2 class="fw-bold mb-2">Our Most Popular Class</h2>
+        <p class="text-muted mb-4">
+            Let's join our famous class, the knowledge provided will definitely be useful for you.
+        </p>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div style="padding: 12px;">
+                        <div class="position-relative d-flex flex-column align-items-center">
+                            <img src="figma_card1.jpeg" class="rounded" alt="Figma UI UX Design"
+                                style="width: 85%; display: block;">
+                            <span
+                                class="position-absolute bg-white rounded px-2 py-1 small text-dark d-flex align-items-center"
+                                style="font-size: 0.9rem; top: 16px; right: 36px;">
+                                <img src="clock-two-oclock.webp" alt="clock"
+                                    style="width: 16px; height: 16px; margin-right: 4px;">
+                                08 hr 12 mins
+                            </span>
+                            <div style="width: 85%; margin-top: 16px;">
+                                <span class="text-success fw-semibold small mb-1 d-block">Design</span>
+                                <h5 class="card-title fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                    Figma UI UX Design..
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"
+                                            stroke="currentColor" stroke-width="2" viewBox="0 0 16 16">
+                                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                                        </svg>
+                                    </span>
+                                </h5>
+                                <p class="card-text text-muted mb-2" style="font-size: 0.95rem;">Use Figma to get a job
+                                    in UI Design, User Interface, User Experience design.</p>
+                                <div class="mb-2">
+                                    <span class="text-success fw-bold">4.3</span>
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                    <span class="text-muted small">(16,325)</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center">
+                                        <img src="Jane_Cooper.png" alt="Jane Cooper" class="rounded-circle me-2"
+                                            width="40" height="32">
+                                        <div>
+                                            <span class="small fw-bold text-dark">Jane Cooper</span><br>
+                                            <span class="small text-muted">2001 Enrolled</span>
+                                        </div>
+                                    </div>
+                                    <span class="fw-bold text-success fs-5">$17.84</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div style="padding: 12px;">
+                        <div class="position-relative d-flex flex-column align-items-center">
+                            <img src="learn.webp" class="rounded" alt="Figma UI UX Design"
+                                style="width: 85%;height: 190px ;display: block;">
+                            <span
+                                class="position-absolute bg-white rounded px-2 py-1 small text-dark d-flex align-items-center"
+                                style="font-size: 0.9rem; top: 16px; right: 36px;">
+                                <img src="clock-two-oclock.webp" alt="clock"
+                                    style="width: 16px; height: 16px; margin-right: 4px;">
+                                06 hr 3 mins
+                            </span>
+                            <div style="width: 85%; margin-top: 16px;">
+                                <span class="text-success fw-semibold small mb-1 d-block">Design</span>
+                                <h5 class="card-title fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                    Learn with Shoaib
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"
+                                            stroke="currentColor" stroke-width="2" viewBox="0 0 16 16">
+                                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                                        </svg>
+                                    </span>
+                                </h5>
+                                <p class="card-text text-muted mb-2" style="font-size: 0.95rem;">Design Web Sites and
+                                    Mobile Apps that
+                                    your Users love and Return to Again</p>
+                                <div class="mb-2">
+                                    <span class="text-success fw-bold">3.9</span>
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                    <span class="text-muted small">(832)</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center">
+                                        <img src="jenny.webp" alt="Jane Cooper" class="rounded-circle me-2" width="40"
+                                            height="32">
+                                        <div>
+                                            <span class="small fw-bold text-dark">Jenny Wilson</span><br>
+                                            <span class="small text-muted">2001 Enrolled</span>
+                                        </div>
+                                    </div>
+                                    <span class="fw-bold text-success fs-5">$8.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div style="padding: 12px;">
+                        <div class="position-relative d-flex flex-column align-items-center">
+                            <img src="ui.jpeg" class="rounded" alt="Figma UI UX Design"
+                                style="width: 85%;height: 190px ;display: block;">
+                            <span
+                                class="position-absolute bg-white rounded px-2 py-1 small text-dark d-flex align-items-center"
+                                style="font-size: 0.9rem; top: 16px; right: 36px;">
+                                <img src="clock-two-oclock.webp" alt="clock"
+                                    style="width: 16px; height: 16px; margin-right: 4px;">
+                                01 hr 2 mins
+                            </span>
+                            <div style="width: 85%; margin-top: 16px;">
+                                <span class="text-success fw-semibold small mb-1 d-block">Design</span>
+                                <h5 class="card-title fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                    Building User Interface
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"
+                                            stroke="currentColor" stroke-width="2" viewBox="0 0 16 16">
+                                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                                        </svg>
+                                    </span>
+                                </h5>
+                                <p class="card-text text-muted mb-2" style="font-size: 0.95rem;">Learn how to apply User
+                                    Experience(UX)
+                                    principles to your website designs
+                                </p>
+                                <div class="mb-2">
+                                    <span class="text-success fw-bold">4.2</span>
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                    <span class="text-muted small">(125)</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center">
+                                        <img src="ui_man.jpeg" alt="Jane Cooper" class="rounded-circle me-2" width="40"
+                                            height="32">
+                                        <div>
+                                            <span class="small fw-bold text-dark">Esther Howard</span><br>
+                                            <span class="small text-muted">2001 Enrolled</span>
+                                        </div>
+                                    </div>
+                                    <span class="fw-bold text-success fs-5">$11.70</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Dots and Button -->
+        <div class="d-flex flex-column align-items-center mt-4">
+            <div class="mb-3">
+                <span class="bg-success rounded-pill d-inline-block" style="width: 32px; height: 8px;"></span>
+                <span class="bg-secondary rounded-pill d-inline-block mx-1"
+                    style="width: 8px; height: 8px; opacity: 0.3;"></span>
+                <span class="bg-secondary rounded-pill d-inline-block"
+                    style="width: 8px; height: 8px; opacity: 0.3;"></span>
+            </div>
+            <button class="btn btn-outline-secondary rounded px-4 py-2 "
+                style="background: #fff; border: 1px solid #8a8282;color: black;">Explore All Programs</button>
+        </div>
+    </section>
+    <section class="category-section container">
+        <h5 style="text-align: left;">Explore Categories</h5>
+        <h2 style="text-align: left;">Explore Categories</h2>
+        <p style="text-align: left;">Let's join our famous class, the knowledge provided will definitely be useful for
+            you.</p>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <span>Design</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Development</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-microphone"></i>
+                        <span>Marketing</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Business</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-snowflake"></i>
+                        <span>Lifestyle</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-camera-retro"></i>
+                        <span>Photography</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-music"></i>
+                        <span>Music</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                       <i class="fa-solid fa-square-virus"></i>
+                        <span>Data Science</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span>Personal Development</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <span>Health & Fitness</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-sack-dollar"></i>
+                        <span>Finance</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="category-card">
+                    <div class="category-name">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <span>Teaching</span>
+                    </div>
+                    <span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="green"
+                            stroke-width="2" viewBox="0 0 16 16">
+                            <path d="M4 12L12 4" /> <!-- Diagonal line -->
+                            <path d="M8 4h4v4" /> <!-- Arrow head -->
+                        </svg>
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <div class="container py-5">
+        <!-- Intro Section -->
+        <!-- Intro Section -->
+        <div class="intro-text">
+            <h2 class="mb-3">Our Benefits</h2>
+            <h1>By Joining Our Platform, One Can </h1>
+            <h1>Avail a Lot Of Benefits</h1>
+            <p class="mb-0 fw-semibold">Install our top-rated dropshipping app to your e-commerce site</p>
+            <p class="fw-semibold">and get access to US Suppliers, AliExpress vendors, and the best.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+            <!-- Example Card -->
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">01</div>
+                    <h5 class="fw-bold">Standardization</h5>
+                    <p>
+                        When working in a global workplace, it’s often difficult to gauge learners’ training
+                        experiences,which are...
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> inconsistent across regions. Weekend UX helps unify training delivery,
+                            ensuring every learner receives a consistent and high-quality experience regardless of
+                            location.</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Repeat for other cards -->
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">02</div>
+                    <h5 class="fw-bold">Reduced Costs</h5>
+                    <p>
+                        With Weekend UX, there’s no cost to reproduce materials and thanks to mobile learning and
+                        microlearning...
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> you can minimize training expenses while maximizing reach. Digital
+                            delivery eliminates printing and shipping costs, making it ideal for scaling education
+                            affordably.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">03</div>
+                    <h5 class="fw-bold">More Customization</h5>
+                    <p>
+                        ust like learners aren't one-size-fits-all,learning its not a one-size-fits-all experience.By
+                        using different...
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> you can minimize training expenses while maximizing reach. Digital
+                            delivery eliminates printing and shipping costs, making it ideal for scaling education
+                            affordably.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">04</div>
+                    <h5 class="fw-bold">Affordable Pricing</h5>
+                    <p>
+                        With Weekend UX, there’s no cost to reproduce materials and thanks to mobile learning and
+                        microlearning...
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> you can minimize training expenses while maximizing reach. Digital
+                            delivery eliminates printing and shipping costs, making it ideal for scaling education
+                            affordably.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">05</div>
+                    <h5 class="fw-bold">Learner Satisfaction</h5>
+                    <p>
+                        If you really want students to retain what they learn,you'll need to aim for high satisfaction
+                        rates.Bad....
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> you can minimize training expenses while maximizing reach. Digital
+                            delivery eliminates printing and shipping costs, making it ideal for scaling education
+                            affordably.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="benefit-card h-100">
+                    <div class="benefit-icon mb-3">06</div>
+                    <h5 class="fw-bold">Multimedia Materials</h5>
+                    <p>
+                        One of the main reasons why custom eLearning is effective is that it's the perfect delivery
+                        method for....
+                        <span class="read-more" onclick="showMore(this)">Read More</span>
+                        <span class="extra-text"> you can minimize training expenses while maximizing reach. Digital
+                            delivery eliminates printing and shipping costs, making it ideal for scaling education
+                            affordably.</span>
+                    </p>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-md-4 mb-4">
+                    <p><i class="fas fa-envelope me-2"></i> hello@example.com</p>
+                    <p><i class="fas fa-phone me-2"></i> 9876543210</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Somewhere in the World</p>
+                </div>
+
+                <!-- Home Links -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">Home</h6>
+                    <p><a href="#">Our Courses</a></p>
+                    <p><a href="#">Our Testimonials</a></p>
+                    <p><a href="#">Our FAQ</a></p>
+                </div>
+
+                <!-- About Us Links -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold">About Us</h6>
+                    <p><a href="#">Company</a></p>
+                    <p><a href="#">Achievements</a></p>
+                    <p><a href="#">Our Goals</a></p>
+                </div>
+
+                <!-- Social Profiles -->
+                <div class="col-md-4 mb-4">
+                    <h6 class="fw-bold">Social Profiles</h6>
+                    <div class="social-icons mt-2">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                ©2025 All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showMore(element) {
+            const extraText = element.nextElementSibling;
+            extraText.style.display = 'inline';
+            element.style.display = 'none';
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

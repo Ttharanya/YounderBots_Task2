@@ -13,53 +13,93 @@
 <body>
     <nav class="navbar navbar-expand-lg bg-white shadow-sm">
         <div class="container">
-            <!-- Mobile search bar -->
-            <form class="w-100 d-block d-lg-none my-2">
+
+            <!-- Left: Home + Courses (Laptop) -->
+            <ul class="navbar-nav flex-row d-none d-lg-flex">
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold px-3 py-2" href="#"
+                        style="background-color: #e6f9ee; border-radius: 8px;">Home</a>
+                </li>
+                <li class="nav-item ms-3">
+                    <a class="btn px-3 py-2" href="#">Courses</a>
+                </li>
+            </ul>
+
+            <!-- Center: Search (Laptop) -->
+            <form class="ms-5 my-2 my-lg-0 d-none d-lg-block" style="width:400px;">
                 <div class="position-relative">
-                    <input class="form-control ps-5" type="search" placeholder="Search" aria-label="Search"
-                        style="background-color: #f8fffa;">
+                    <input class="form-control ps-5 search-input" type="search" placeholder="Search"
+                        aria-label="Search">
                     <img src="search_emoji.webp" alt="search"
-                        style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; opacity: 1;">
+                        style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px;">
                 </div>
             </form>
 
-            <!-- Toggler (mobile only) -->
-            <button class="navbar-toggler d-lg-none ms-0" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <!-- Right: Signup + Login (Laptop) -->
+            <div class="d-none d-lg-flex ms-3">
+                <a href="#" class="btn px-3 py-2 me-2">Sign Up</a>
+                <a href="#" class="btn btn-success">Login</a>
+            </div>
 
-            <!-- Nav content -->
-            <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
-                <!-- Nav items (common for mobile & desktop) -->
-                <ul class="navbar-nav align-items-lg-center">
-                    <li class="nav-item">
-                        <a class="nav-link active fw-bold px-3 py-2" href="#"
-                            style="background-color: #e6f9ee; border-radius: 8px;">Home</a>
-                    </li>
-                    <li class="nav-item ms-lg-3">
-                        <a class="btn px-3 py-2" href="#">Courses</a>
-                    </li>
-                    <li class="nav-item ms-lg-3">
-                        <a class="btn px-3 py-2" href="#">Sign Up</a>
-                    </li>
-                    <li class="nav-item ms-lg-2">
-                        <a class="btn btn-success px-3 py-2" href="#">Login</a>
-                    </li>
-                </ul>
+            <!-- Mobile View Controls -->
+            <div class="d-flex d-lg-none w-100 justify-content-between">
+                <!-- Left Hamburger -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-                <!-- Desktop search bar -->
-                <form class="d-none d-lg-block mx-4" style="width:400px;">
-                    <div class="position-relative">
-                        <input class="form-control ps-5" type="search" placeholder="Search" aria-label="Search"
-                            style="background-color: #f8fffa;">
-                        <img src="search_emoji.webp" alt="search"
-                            style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; opacity: 1;">
-                    </div>
-                </form>
+                <!-- Right Icons -->
+                <div>
+                    <button class="icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mobileSearch">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button class="icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mobileAuth">
+                        ⋯
+                    </button>
+                </div>
             </div>
         </div>
     </nav>
+
+    <!-- Collapsible Mobile Sections -->
+    <div class="container d-lg-none">
+        <!-- Mobile: Home + Courses -->
+        <div class="collapse" id="mobileNav">
+            <ul class="navbar-nav mt-2">
+                <li class="nav-item mb-2">
+                    <a class="nav-link active fw-bold px-3 py-2" href="#"
+                        style="background-color: #e6f9ee; border-radius: 8px;">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn px-3 py-2" href="#">Courses</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Mobile: Search -->
+        <div class="collapse" id="mobileSearch">
+            <form class="mt-2">
+                <div class="position-relative">
+                    <input class="form-control ps-5 search-input" type="search" placeholder="Search"
+                        aria-label="Search">
+                    <img src="search_emoji.webp" alt="search"
+                        style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px;">
+                </div>
+            </form>
+        </div>
+
+        <!-- Mobile: Signup + Login -->
+        <div class="collapse" id="mobileAuth">
+            <ul class="navbar-nav mt-2">
+                <li class="nav-item mb-2">
+                    <a href="#" class="btn px-3 py-2 w-100">Sign Up</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="btn btn-success w-100">Login</a>
+                </li>
+            </ul>
+        </div>
+    </div>
     <section class="container text-center py-5">
         <div class="mb-4">
             <h2 class="fw-bold">
@@ -365,7 +405,7 @@
             <div class="col">
                 <div class="category-card">
                     <div class="category-name">
-                       <i class="fa-solid fa-square-virus"></i>
+                        <i class="fa-solid fa-square-virus"></i>
                         <span>Data Science</span>
                     </div>
                     <span>
